@@ -1,4 +1,4 @@
-Linking RN Libraries to iOS
+# Linking RN Libraries to iOS
 
 In root project folder:
 1. Run `yarn add (your lib here)`
